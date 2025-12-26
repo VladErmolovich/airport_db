@@ -1,0 +1,24 @@
+# Environment variables
+.env
+
+# PostgreSQL data
+postgres_data/
+
+# Backup files
+*.sql.backup
+*.dump
+backup.sql
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
